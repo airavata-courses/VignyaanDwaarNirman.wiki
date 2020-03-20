@@ -13,3 +13,4 @@
 * * Model Analysis in Python 
 * Deploy the web application to Jetstream Cloud Environment using OpenStack API using Kubernetes and CI-CD Tools
 * The architecture of the application looks like this: 
+![Screenshot_1](https://user-images.githubusercontent.com/39978963/77211201-9c3e5680-6ad9-11ea-9483-6a4b5a69429c.jpg)
