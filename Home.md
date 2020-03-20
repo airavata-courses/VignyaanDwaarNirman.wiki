@@ -5,7 +5,7 @@
 * Orchestrating all the micro-services through Kubernetes and CI/CD using Travis CI.
 * Implementing the following micro-services in respective programming stacks:
 * * Frontend in React JS
-* * API Gateway in JAVA
+* * API Gateway in Spring-Boot
 * * User Management in Node JS
 * * Session Management in Node JS
 * * Data Retrieval in Python
