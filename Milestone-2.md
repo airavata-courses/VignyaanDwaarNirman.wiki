@@ -31,9 +31,15 @@ The config files create 3 replicas of each micro-service of Type Service and Typ
 
 ### Jemeter Results
 
-1 Replica 2000 Users
+#### 1 Replica 2000 Users
+
+Throughput: 48.519/minute
+
 ![one_replica](https://user-images.githubusercontent.com/39978963/77212252-cb09fc00-6adc-11ea-81c3-350e976e8f39.jpg)
 
-3 Replica 2000 Users
+#### 3 Replica 2000 Users
+
+Throughput: 600.943/minute
+
 ![three_replica](https://user-images.githubusercontent.com/39978963/77212272-deb56280-6adc-11ea-9406-60730fe4730a.jpg)
 
