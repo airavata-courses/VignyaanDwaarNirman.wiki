@@ -17,4 +17,4 @@ The service mesh is usually implemented by providing a proxy instance, called a 
 
 ### Istio with Envoy Proxy
 Istio works by having a small network proxy sit alongside each microservice. This so-called “sidecar” intercepts all of the service’s traffic and handles it more intelligently. Istio uses the Envoy proxy as its sidecar. The whole set of sidecars, one per microservice, is called the data plane. The work of the sidecars is coordinated by a small number of central components called the control plane.
-[[https://github.com/airavata-courses/ScrumLords/blob/master/diagrams/istio_arch_2.png|alt=alternate_text]]
+[[https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/istio_diagram.jpg]]
