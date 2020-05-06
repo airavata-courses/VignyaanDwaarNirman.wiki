@@ -8,6 +8,9 @@ Following are the desired improvements:
 3. **Monitoring** - A service mesh to collect and provide various system/network metrics can be implemented.
 4. **Sidecar Proxy** - Inter-service communication can be improved by addition of sidecar proxies, which would become solely responsible for the communication of microservices. This can be achieved through the integration of a service mesh.
 
+## Changes from Initial Proposal
+After, studying service meshes and comparing it with our current architecture, we decided on scraping Encryption, as the data sent from the front-end to the api-gateway is already encrypted, and rest of the communication is already hidden behind the api-gateway layer.
+
 ## Problem Statement Development: 
 
 https://github.com/airavata-courses/VignyaanDwaarNirman/issues/29
@@ -19,6 +22,8 @@ https://github.com/airavata-courses/VignyaanDwaarNirman/issues/32
 https://github.com/airavata-courses/VignyaanDwaarNirman/issues/34
 
 ## Methodology
+
+After, looking into serivce mesh technology, we realized how the existing application can be improved from the developer's point of view. Monitoring is a big asset which can effectively help analyze the traffic flow and check which particular microservices experience loads at peak loads. So, trying to address some of the existing architectural flaws that we felt existed in the current deployed instances. We decided to continue with Istio and by further monitoring the traffic and testing the application against multiple loads using the Kiali Dashboard provided with Istio. Below are the steps to setup Istio.
 
 To install Istio on our Kubernetes cluster, 
 
@@ -40,10 +45,6 @@ $ kubectl label namespace default istio-injection=enabled
 $ istioctl dashboard kiali
 $ istioctl dashboard grafana
 ```
-
-To access dashboards,
-username:
-password:
 
 ![WhatsApp Image 2020-05-05 at 10 16 01 PM (1)](https://user-images.githubusercontent.com/39978963/81136392-72c27880-8f29-11ea-967e-34144c674dc0.jpeg)
 
