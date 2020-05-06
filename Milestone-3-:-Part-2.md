@@ -12,11 +12,10 @@ https://github.com/airavata-courses/VignyaanDwaarNirman/issues/32
 
 https://github.com/airavata-courses/VignyaanDwaarNirman/issues/34
 
-## Methodology: How did you investigate the problem? 
+## Methodology
 
-## Evaluation: How did you evaluate your problem? Provide documentation that allows graders to reproduce your evaluations.
+## Evaluation
 
-## Conclusions and Outcomes: What did you conclude based on your evaluations? How do you objectively substantiate your conclusions?  Negative conclusions are acceptable if properly substantiated.
+## Conclusions and Outcomes
 
-
-## Team Member Contributions: Summarize what each team member contributed. Each team member should list git commits, issues, pull requests, and discussion list posts to substantiate effort. 
+## Team Member Contributions
