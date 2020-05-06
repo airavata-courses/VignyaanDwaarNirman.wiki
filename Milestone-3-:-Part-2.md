@@ -43,7 +43,6 @@ $ istioctl manifest apply --set profile=demo
 ```
 $ kubectl label namespace default istio-injection=enabled
 $ istioctl dashboard kiali
-$ istioctl dashboard grafana
 ```
 
 ![WhatsApp Image 2020-05-05 at 10 16 01 PM (1)](https://user-images.githubusercontent.com/39978963/81136392-72c27880-8f29-11ea-967e-34144c674dc0.jpeg)
@@ -52,6 +51,11 @@ $ istioctl dashboard grafana
 
 
 ## Evaluation
+As mentioned in the methodology above, we had some assumptions about the flaws in our architecture and after installing istio and monitoring the traffic we came to know about other possible improvements. Following are some of the references which helped us a lot along the way: 
+[ What is Istio? ](https://istio.io/docs/concepts/what-is-istio/)
+[Basic Installation of Istio](https://istio.io/docs/setup/getting-started/)
+[For proper integration of Istio with current deployment](https://medium.com/@zhaohuabing/the-obstacles-to-put-istio-into-production-and-how-we-solve-them-90030b4dbbe5)
+[As Jetstream Instances do not have an external load balancer, this was helpful in accessing dashboards](https://github.com/DickChesterwood/istio-fleetman/tree/master/_course_files/warmup-exercise)
 
 ## Conclusions and Outcomes
 
