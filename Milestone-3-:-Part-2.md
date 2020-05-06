@@ -60,4 +60,29 @@ As mentioned in the methodology above, we had some assumptions about the flaws i
 
 ## Conclusions and Outcomes
 
+Service Meshes while hard to get a grasp on at first, having a steep learning curve and a tedious installation and integration is an amazing utility and practically a must in the current tech-world, seeing the utility and control it provides over an application is simply fascinating. Integrating Istio with our application provided us with an amazing amount of added utilities and complete control over the system, various factors like Monitoring, Traffic Management, Authentication and Load Balancing which seem like a far-fetched complex dream for us actually became a reality thanks to Istio.
+
 ## Team Member Contributions
+
+Every team member contributed equally for the success of the project, all kind of work may it be, Learning, Debugging, Installation, Implementation, Documentation was divided equally among all the team members and approached it with utmost zeal and enthusiasm.
+
+Anshul Vohra : 
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/28
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/29
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/30
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/31
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/32
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/34
+Viral Prajapati : 
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/28
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/29
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/30
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/31
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/32
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/34
+Devansh Jain :
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/28
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/29
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/31
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/32
+* https://github.com/airavata-courses/VignyaanDwaarNirman/issues/34
