@@ -2,6 +2,12 @@
 ## Problem Statement
 The current implementation of the Radar Data Visualization Applications has some avenues where improvement is possible, for example, inter-service communication, security, service authorization, load balancing and improved monitoring. All of these can be achieved through an integration of a service mesh layer above the existing Kubernetes architecture. 
 
+Following are the desired improvements:
+1. **Service Authorization & Authentication** - A service mesh can be implemented to enforce inter-service communication restrictions.
+2. **Load Balancing** - The current architecture uses a round-robin fashion of load balancing, now although this works it is not an optimum way to do it, this can be improved by integration of a service mesh which offers multiple options of doing so like Random, Weighted, Less requests.
+3. **Monitoring** - A service mesh to collect and provide various system/network metrics can be implemented.
+4. **Sidecar Proxy** - Inter-service communication can be improved by addition of sidecar proxies, which would become solely responsible for the communication of microservices. This can be achieved through the integration of a service mesh.
+
 ## Problem Statement Development: 
 
 https://github.com/airavata-courses/VignyaanDwaarNirman/issues/29
