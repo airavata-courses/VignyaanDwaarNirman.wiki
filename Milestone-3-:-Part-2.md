@@ -42,12 +42,31 @@ $ istioctl manifest apply --set profile=demo
 3. Add a namespace label to instruct Istio to automatically inject Envoy sidecar proxies when we deploy the application later. This sidecar injection facilitates the inbound and outbound traffic for each service.
 ```
 $ kubectl label namespace default istio-injection=enabled
+$ kubectl apply -f kiali.yaml
 $ istioctl dashboard kiali
 ```
+[Click here to check kiali.yaml](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/kubectl/istio/kiali.yaml)  
 [Click here to access the Kiali Dashboard](http://149.165.168.66:32000/kiali/console/overview?duration=60&refresh=15000)
 
 Username: admin
 Password: admin
+
+We implemented Service Authentication and Authorization between microservices using Istio build-in mTLS authentication. It provides each service with a strong identity representing its role to enable interoperability across clusters and clouds, secures service-to-service communication & provides a key management system to automate key and certificate generation, distribution, and rotation. 
+
+```
+$ kubectl apply -f tls-strict.yaml
+```
+[Click here to check tls-strict.yaml](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/kubectl/istio/tls-strict.yaml)
+
+We can gracefully implement Load balancing using Istio that lets us update the configuration to incorporate various algorithms like round robin, random, weighted etc. We implemented it using below commands:
+```
+$ kubectl apply -f httpGateway.yaml
+$ kubectl apply -f DestinationRules.yaml
+$ kubectl apply -f virtualService.yaml
+```
+[Click here to check httpGateway.yaml](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/kubectl/istio/httpGateway.yaml)  
+[Click here to check DestinationRules.yaml](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/kubectl/istio/DestinationRules.yaml)  
+[Click here to check virtualService.yaml](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/kubectl/istio/virtualService.yaml)  
 
 ![Service-Health graph](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/health.PNG)
 
