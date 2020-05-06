@@ -44,6 +44,11 @@ $ istioctl manifest apply --set profile=demo
 $ kubectl label namespace default istio-injection=enabled
 $ istioctl dashboard kiali
 ```
+[Click here to access the Kiali Dashboard](http://149.165.168.66:32000/kiali/console/overview?duration=60&refresh=15000)
+
+Username: admin
+Password: admin
+
 ![Service-Health graph](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/health.PNG)
 
 Kiali Dashboard
