@@ -55,10 +55,8 @@ As mentioned in the methodology above, we had some assumptions about the flaws i
 * [ What is Istio? ](https://istio.io/docs/concepts/what-is-istio/)
 
 * [Basic Installation of Istio](https://istio.io/docs/setup/getting-started/)
-* [For proper integration of Istio with current deployment](https://medium.com/@zhaohuabing/the-obstacles-to-put-istio- 
-  into-production-and-how-we-solve-them-90030b4dbbe5)
-* [As Jetstream Instances do not have an external load balancer, this was helpful in accessing dashboards] 
-  (https://github.com/DickChesterwood/istio-fleetman/tree/master/_course_files/warmup-exercise)
+* [For proper integration of Istio with current deployment](https://medium.com/@zhaohuabing/the-obstacles-to-put-istio-into-production-and-how-we-solve-them-90030b4dbbe5)  
+* [As Jetstream Instances do not have an external load balancer, this was helpful in accessing dashboards](https://github.com/DickChesterwood/istio-fleetman/tree/master/_course_files/warmup-exercise) 
 
 ## Conclusions and Outcomes
 
