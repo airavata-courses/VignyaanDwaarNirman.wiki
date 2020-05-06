@@ -44,14 +44,21 @@ $ istioctl manifest apply --set profile=demo
 $ kubectl label namespace default istio-injection=enabled
 $ istioctl dashboard kiali
 ```
+![Service-Health graph](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/health.PNG)
+
+Kiali Dashboard
 
 ![WhatsApp Image 2020-05-05 at 10 16 01 PM (1)](https://user-images.githubusercontent.com/39978963/81136392-72c27880-8f29-11ea-967e-34144c674dc0.jpeg)
 
-![Service-Health graph](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/health.PNG)
+Services Health Check
 
-![AppGraph](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/appgraph.PNG)
+![AppGraph](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/Authentication.png)
 
-![ServiceGraph](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/serviceGraph.PNG)
+App-Graph
+
+![ServiceGraph](https://github.com/airavata-courses/VignyaanDwaarNirman/blob/Assignment1/Authentication_service.png)
+
+App-Service Graph
 
 
 ## Evaluation
