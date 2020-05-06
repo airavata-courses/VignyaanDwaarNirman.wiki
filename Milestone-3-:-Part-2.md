@@ -1,6 +1,6 @@
 # Assignment 3 : Part 1
 ## Problem Statement
-The current implementation of the Radar Data Visualization Applications has some avenues where improvement is possible, for example, inter-service communication, security, service authorization, load balancing and improved monitoring. All of these can be achieved through an integration of a service mesh layer above the existing Kubernetes architecture. 
+As discussed in the previous proposal the current implementation of the Radar Data Visualization Applications has some avenues where improvement is possible, for example, inter-service communication, security, service authorization, load balancing and improved monitoring. All of these can be achieved through an integration of a service mesh layer above the existing Kubernetes architecture. 
 
 Following are the desired improvements:
 1. **Service Authorization & Authentication** - A service mesh can be implemented to enforce inter-service communication restrictions.
